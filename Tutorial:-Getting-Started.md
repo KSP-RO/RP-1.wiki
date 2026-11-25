@@ -1,3 +1,7 @@
+**This page is very old, and much of the information on it is no longer accurate. If you're looking for how to get started with RP-1, read the [Installation Guide](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5) and [Early career tutorial](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial); the [front page of the wiki](https://github.com/KSP-RO/RP-1/wiki) links to those pages, and to more information about recent versions of RP-1.**
+
+***
+
 ## Introduction
 This tutorial will get you up and running in RP-0. We'll cover a couple of the easily-missed bits during installation, then dive right into gameplay. At the end of this tutorial you should have breached the Earth's atmosphere and have enough science to unlock tech nodes required for orbital launches.
 
