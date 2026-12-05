@@ -130,6 +130,6 @@ flowchart LR
 | **Outer Planet Flyby** | 18 | 2 | Complete the Early Inner Planet Probes program. | Flyby at least four of the outer planets. |
 | **Outer Gas Giant Survey** | 18 | 4 | Complete the Outer Planet Flyby program. | Orbit Uranus and Neptune, flyby some of their Moons and send an atmospheric probe to at least one of them. |
 | **Plutonian Landings** | 21 | 4 | Complete the Outer Planet Flyby program. | Land on Pluto and Charon. |
-| **Early Lunar Habitation** | 8 | 4 | Complete longer stays and advanced science on the Moon, culminating in a 6-month long-term habitation project. | Send crew to stay on the Moon for long-term operations. |
+| **Early Lunar Habitation** | 8 | 4 | Complete Crewed Targeted Moon Landing and have Early Earth Space Stations active or completed. | Send crew to stay on the Moon for long-term operations. |
 | **Crewed Mars Exploration** | 12 | 6 | Complete Crewed Lunar Program, and Collect Second Generation Station Science from the Early Station Program. | Send crew to orbit Mars and land crew on either Phobos or Mars. |
  
