@@ -18,7 +18,7 @@ The Demonstrate Engine Ignition In Space contract will be your space program's s
 
 The requirements of this contract are very similar to the In-Space Attitude Control milestone, with two important distinctions:
 1. You only need to maintain active avionics control until you've reached 140km of altitude.
-2. You need to perform a burn of at least 2500 m/s after the attitude control exercises whilst holding a specific attitude without a roll requirement.
+2. You need to perform a burn of at least 2500 m/s after the attitude control exercises whilst holding a specific attitude without a roll requirement (any delta-v not expended at that attitude will not count).
 3. You now need to reach at least 1200 km downrange.
 
 These requirements combined inform that you need guidance for the attitude control exercises, but may perform the burn with an unguided spin-stabilised stage, as long as it holds a specific pitch and heading.
@@ -76,7 +76,7 @@ Once you've confirmed this and saved your design, head out into the simulation. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/e20e6015-68bf-4573-b90e-d87fbf02e854" />
 
-Once you've completed the attitude control excercises, you should be nearing your apoapsis. Use Smart A.S.S. to point at HDG 90 and PIT 0, and hold either the Q or E key to start rolling. Keep holding the roll key you've chosen until you reach a roll rate of about 0.33 revolutions per second. Finally, you need to settle the propellant for your upper stage. Throttle up (settling propellant in this way needs the Use RCS to ullage setting to be enabled in utilities) and stage when the PAW of the Aerobee says Propellant: Very Stable (100%).
+Once you've completed the attitude control exercises, you should be nearing your apoapsis. Use Smart A.S.S. to point at HDG 90 and PIT 0, and hold either the Q or E key to start rolling. Keep holding the roll key you've chosen until you reach a roll rate of at least 0.33 revolutions per second (120 deg/s). Finally, you need to settle the propellant for your upper stage. Throttle up (settling propellant in this way needs the Use RCS to ullage setting to be enabled in utilities) and stage when the PAW of the Aerobee says Propellant: Very Stable (100%).
 
 <img alt="image" src="https://github.com/user-attachments/assets/11537564-057c-4bee-b93a-bfe689b135ad" />
 
