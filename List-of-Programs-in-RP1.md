@@ -1,4 +1,5 @@
 Solid: Must be completed
+
 Dashed: Must be active
  
 ```mermaid
