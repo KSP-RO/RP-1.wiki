@@ -70,7 +70,7 @@ Although ROEngines will provide most of the engines you could ever want for your
 * [Near Future Propulsion](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/) - This mod pack contains a wide variety of ion engines.
 * [ROEngines Extended](https://github.com/Capkirk123/ROEngines-Extended) - A quick and dirty mod that clones existing ROEngines parts to create some more obscure engines, including the AR-22, RD-263, RL-200, RS-44, and RS-76.
 * [Rocket Motor Menagerie](https://forum.kerbalspaceprogram.com/topic/202266-112x-rocket-motor-menagerie-v110-stockalike-engine-pack/) - This mod contains a decent amount of RS-25 variants and other similar FRSC (fuel-rich staged combustion) engines.
-* [Stockish Project Orion](https://forum.kerbalspaceprogram.com/topic/192855-18x-111x-stockish-project-orion-v182-update-12292020/), *Requires Manual Install* - Ol' Boom Boom. Adds parts for the USAF Orion and a Medusa drive.
+* [Stockish Project Orion](https://forum.kerbalspaceprogram.com/topic/192855-18x-111x-stockish-project-orion-v182-update-12292020/), *Labelled Incompatible in CKAN; requires manual override* - Ol' Boom Boom. Adds parts for the USAF Orion and a Medusa drive.  Incompatible with Principia.  
 
 ### Misc Parts
 Various high-quality parts mods that provide unique parts for your RP-1 career.
