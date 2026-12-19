@@ -1,3 +1,5 @@
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/In‐Space-Ignition-Milestone) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
+
 > [!NOTE]
 > This tutorial was written when the 3000Km downrange contract was a required part of the Early Rocket Development Program, which it no longer is as of [RP-1 v4.8.0.0](https://github.com/KSP-RO/RP-1/releases/tag/v4.8.0.0). It can still be completed optionally for extra confidence, but be aware that some of the wording may be outdated.
 
@@ -134,4 +136,4 @@ Do bear in mind that these are minimum delta-V values. If your rocket has a low 
 
 So, congrats! You have just made your first step toward orbital rocketry. This is one of the first difficult contracts you will complete, and has hopefully prepared you for actual orbital rockets. The next chapter will cover how to build a proper orbital rocket and launch your first artificial satellite!
 
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
+[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/In‐Space-Ignition-Milestone) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
