@@ -1,6 +1,8 @@
-[Previous Chapter](https://github.com/KSP-RO/RP-1/wiki/Upgrading-Sounding-Rockets) -- [Main Page](https://github.com/KSP-RO/RP-1/wiki/Early-Career-Tutorial) -- [Next Chapter](https://github.com/KSP-RO/RP-1/wiki/Early-Light-Orbital-Rocket-Tutorial-(P&LC))
+> [!NOTE]
+> This tutorial was written when the 3000Km downrange contract was a required part of the Early Rocket Development Program, which it no longer is as of [RP-1 v4.8.0.0](https://github.com/KSP-RO/RP-1/releases/tag/v4.8.0.0). It can still be completed optionally for extra confidence, but be aware that some of the wording may be outdated.
 
-### Note: The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is not included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
+> [!NOTE]
+> The following tutorial uses [ZTheme](https://github.com/zapSNH/ZTheme), a mod that replaces KSP's GUI with a dark theme. It is not included with RP-1 Express Install by default and you will have to install it by yourself if you want it. It is NOT required.
 
 
 # Introduction
